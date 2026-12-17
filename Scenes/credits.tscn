@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://c4xwr4jquqqv1"]
+
+[ext_resource type="Script" uid="uid://dsmi4cq2ff5wg" path="res://Scenes/credits.gd" id="1_r18jl"]
+
+[node name="Node2D" type="Node2D" unique_id=1837219789]
+script = ExtResource("1_r18jl")
+
+[node name="Label" type="Label" parent="." unique_id=1165685051]
+offset_left = 201.0
+offset_top = 31.0
+offset_right = 1670.0
+offset_bottom = 856.0
+theme_override_font_sizes/font_size = 200
+text = "Credits:
+Torres Wang
+Hezekiah Kwok"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="startButton2" type="Button" parent="." unique_id=1245414978]
+offset_left = 848.0
+offset_top = 888.0
+offset_right = 1167.0
+offset_bottom = 997.0
+theme_override_font_sizes/font_size = 40
+text = "Back"
+
+[connection signal="pressed" from="startButton2" to="." method="_back"]

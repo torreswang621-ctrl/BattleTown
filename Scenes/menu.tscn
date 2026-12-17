@@ -5,8 +5,31 @@
 [node name="Node2D" type="Node2D" unique_id=1186051669]
 script = ExtResource("1_1rerr")
 
+[node name="Label" type="Label" parent="." unique_id=453399574]
+offset_left = 201.0
+offset_top = 31.0
+offset_right = 1670.0
+offset_bottom = 455.0
+theme_override_font_sizes/font_size = 100
+text = "Game Name"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="startButton" type="Button" parent="." unique_id=796241411]
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 265.0
+offset_top = 555.0
+offset_right = 584.0
+offset_bottom = 664.0
+theme_override_font_sizes/font_size = 40
+text = "Start"
+
+[node name="startButton2" type="Button" parent="." unique_id=1307880396]
+offset_left = 265.0
+offset_top = 739.0
+offset_right = 584.0
+offset_bottom = 848.0
+theme_override_font_sizes/font_size = 40
+text = "Credits"
 
 [connection signal="pressed" from="startButton" to="." method="_start"]
+[connection signal="pressed" from="startButton2" to="." method="_credits"]

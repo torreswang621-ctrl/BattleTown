@@ -13,3 +13,7 @@ func _process(_delta: float) -> void:
 
 func _start() -> void:
 	get_tree().change_scene_to_file("res://Scenes/main.tscn")
+
+
+func _credits() -> void:
+	get_tree().change_scene_to_file("res://Scenes/credits.tscn")
