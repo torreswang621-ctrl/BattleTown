@@ -1,35 +1,110 @@
 [gd_scene format=3 uid="uid://bbvbfgsytow76"]
 
-[ext_resource type="Script" uid="uid://csqru3wo4cy1i" path="res://Scenes/menu.gd" id="1_1rerr"]
+[ext_resource type="Script" uid="uid://csqru3wo4cy1i" path="res://Scripts/menu.gd" id="1_1rerr"]
+[ext_resource type="Script" uid="uid://dkuy1eocsx6w2" path="res://Scripts/h_slider.gd" id="2_xhh6f"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1rerr"]
+content_margin_left = 0.0
+content_margin_top = 19.0
+content_margin_bottom = 0.0
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cayip"]
+bg_color = Color(0.59607846, 0.59607846, 0.59607846, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
 
 [node name="Node2D" type="Node2D" unique_id=1186051669]
 script = ExtResource("1_1rerr")
 
 [node name="Label" type="Label" parent="." unique_id=453399574]
-offset_left = 201.0
-offset_top = 31.0
-offset_right = 1670.0
-offset_bottom = 455.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 225.5
+offset_top = 52.0
+offset_right = 1694.5
+offset_bottom = 476.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_font_sizes/font_size = 100
 text = "Game Name"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="startButton" type="Button" parent="." unique_id=796241411]
-offset_left = 265.0
-offset_top = 555.0
-offset_right = 584.0
-offset_bottom = 664.0
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2018939902]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 753.5
+offset_top = 431.5
+offset_right = 1166.5
+offset_bottom = 648.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+
+[node name="startButton" type="Button" parent="VBoxContainer" unique_id=796241411]
+layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Start"
 
-[node name="startButton2" type="Button" parent="." unique_id=1307880396]
-offset_left = 265.0
-offset_top = 739.0
-offset_right = 584.0
-offset_bottom = 848.0
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=613715017]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Tutorial"
+
+[node name="creditsButton" type="Button" parent="VBoxContainer" unique_id=1307880396]
+layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Credits"
 
-[connection signal="pressed" from="startButton" to="." method="_start"]
-[connection signal="pressed" from="startButton2" to="." method="_credits"]
+[node name="Node" type="Node" parent="." unique_id=1771671637]
+
+[node name="HSlider" type="HSlider" parent="Node" unique_id=608806012]
+offset_left = 1489.0
+offset_top = 1009.0
+offset_right = 1883.0
+offset_bottom = 1041.0
+theme_override_styles/slider = SubResource("StyleBoxFlat_1rerr")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_cayip")
+step = 0.5
+value = 50.0
+script = ExtResource("2_xhh6f")
+
+[node name="Label3" type="Label" parent="Node" unique_id=951092079]
+offset_left = 1489.0
+offset_top = 952.0
+offset_right = 1858.0
+offset_bottom = 1002.0
+theme_override_font_sizes/font_size = 32
+text = "Audio"
+
+[node name="CheckButton" type="CheckButton" parent="Node" unique_id=1860865571]
+offset_left = 1469.0
+offset_top = 879.0
+offset_right = 1513.0
+offset_bottom = 903.0
+scale = Vector2(2, 2)
+
+[node name="Label2" type="Label" parent="Node" unique_id=519832684]
+offset_left = 1483.0
+offset_top = 826.0
+offset_right = 1641.0
+offset_bottom = 871.0
+theme_override_font_sizes/font_size = 32
+text = "Fullscreen"
+
+[connection signal="pressed" from="VBoxContainer/startButton" to="." method="_start"]
+[connection signal="pressed" from="VBoxContainer/creditsButton" to="." method="_credits"]

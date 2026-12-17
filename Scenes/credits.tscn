@@ -1,28 +1,126 @@
 [gd_scene format=3 uid="uid://c4xwr4jquqqv1"]
 
-[ext_resource type="Script" uid="uid://dsmi4cq2ff5wg" path="res://Scenes/credits.gd" id="1_r18jl"]
+[ext_resource type="Script" uid="uid://dsmi4cq2ff5wg" path="res://Scripts/credits.gd" id="1_r18jl"]
+[ext_resource type="Texture2D" uid="uid://8gh03oph0qbk" path="res://Assets/ChungieSprites.png" id="2_gryuy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ccovl"]
+atlas = ExtResource("2_gryuy")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1bamb"]
+atlas = ExtResource("2_gryuy")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xelri"]
+atlas = ExtResource("2_gryuy")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uah1q"]
+atlas = ExtResource("2_gryuy")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7emq5"]
+atlas = ExtResource("2_gryuy")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r18jl"]
+animations = [{
+"frames": [{
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_ccovl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1bamb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xelri")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uah1q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7emq5")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gryuy"]
 
 [node name="Node2D" type="Node2D" unique_id=1837219789]
 script = ExtResource("1_r18jl")
 
 [node name="Label" type="Label" parent="." unique_id=1165685051]
-offset_left = 201.0
-offset_top = 31.0
-offset_right = 1670.0
-offset_bottom = 856.0
-theme_override_font_sizes/font_size = 200
-text = "Credits:
-Torres Wang
-Hezekiah Kwok"
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 723.0
+offset_top = 40.5
+offset_right = 1197.0
+offset_bottom = 215.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 128
+text = "Credits:"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="Label2" type="Label" parent="." unique_id=2123173563]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 709.0
+offset_top = 247.5
+offset_right = 1211.0
+offset_bottom = 824.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 40
+text = "Main Game Developers:
+Torres Wang
+Hezekiah Kwok
+
+Extra Support:
+Chungie Market Inc. Game Dev Studio
+
+Assets:
+XYZ"
+horizontal_alignment = 1
+autowrap_mode = 3
+
 [node name="startButton2" type="Button" parent="." unique_id=1245414978]
-offset_left = 848.0
-offset_top = 888.0
-offset_right = 1167.0
-offset_bottom = 997.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 800.5
+offset_top = 921.5
+offset_right = 1119.5
+offset_bottom = 1030.5
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_font_sizes/font_size = 40
 text = "Back"
+
+[node name="Chungie" type="AnimatedSprite2D" parent="." unique_id=1285128064]
+position = Vector2(1235, 563)
+scale = Vector2(1.75, 1.75)
+sprite_frames = SubResource("SpriteFrames_r18jl")
+
+[node name="Torres" type="AnimatedSprite2D" parent="." unique_id=1625059844]
+position = Vector2(1235, 563)
+scale = Vector2(1.75, 1.75)
+sprite_frames = SubResource("SpriteFrames_gryuy")
+
+[node name="Hez" type="AnimatedSprite2D" parent="." unique_id=1344264615]
+position = Vector2(1235, 563)
+scale = Vector2(1.75, 1.75)
+sprite_frames = SubResource("SpriteFrames_gryuy")
 
 [connection signal="pressed" from="startButton2" to="." method="_back"]

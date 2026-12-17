@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://1ovhl3hsdjdr"]
+
+[ext_resource type="Script" uid="uid://c8gtyaq21s2np" path="res://Scripts/pause_game.gd" id="1_m1e23"]
+
+[node name="PauseGame" type="CanvasLayer" unique_id=2097159333]
+script = ExtResource("1_m1e23")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=534066663]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -315.5
+offset_top = -216.0
+offset_right = 315.5
+offset_bottom = 262.5
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.3380998, 0.33809963, 0.33809972, 0.5882353)
+
+[node name="Label" type="Label" parent="." unique_id=1645839174]
+z_index = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -212.0
+offset_top = -180.0
+offset_right = 212.0
+offset_bottom = -92.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 64
+text = "Game Paused"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1677235906]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -243.0
+offset_top = -52.5
+offset_right = 243.0
+offset_bottom = 196.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 30
+
+[node name="Resume" type="Button" parent="VBoxContainer" unique_id=1293867068]
+z_index = 1
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Resume Game"
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=1470321125]
+z_index = 1
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Quit"
+
+[node name="MainMenu" type="Button" parent="VBoxContainer" unique_id=271812087]
+z_index = 1
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Return to Main Menu"
+
+[connection signal="pressed" from="VBoxContainer/Resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="VBoxContainer/MainMenu" to="." method="_on_main_menu_pressed"]
