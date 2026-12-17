@@ -1,5 +1,14 @@
 [gd_scene format=3 uid="uid://dttsbmkkopn0r"]
 
-[node name="Node2D" type="Node2D" unique_id=1904966592]
+[ext_resource type="Script" uid="uid://ibm2ceve1bhv" path="res://Scenes/cabinet.gd" id="1_7a4v6"]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2113978679]
+[node name="Node2D" type="Node2D" unique_id=1904966592]
+script = ExtResource("1_7a4v6")
+
+[node name="Door" type="Sprite2D" parent="." unique_id=2113978679]
+z_index = 2
+
+[node name="Back" type="Sprite2D" parent="." unique_id=1448638492]
+
+[node name="Item" type="Sprite2D" parent="." unique_id=875481701]
+z_index = 1
