@@ -55,8 +55,7 @@ func _on_quit_button_pressed() -> void:
 
 
 func _on_tutorial_button_pressed() -> void:
-	pass # Replace with function body.
-
+	get_tree().change_scene_to_file("res://Scenes/tutorial.tscn")
 
 func _on_check_button_toggled(toggled_on: bool) -> void:
 	fullscreen = toggled_on

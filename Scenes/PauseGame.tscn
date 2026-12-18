@@ -55,18 +55,18 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Resume Game"
 
-[node name="Quit" type="Button" parent="VBoxContainer" unique_id=1470321125]
-z_index = 2
-layout_mode = 2
-theme_override_font_sizes/font_size = 40
-text = "Quit"
-
 [node name="MainMenu" type="Button" parent="VBoxContainer" unique_id=271812087]
 z_index = 2
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Return to Main Menu"
 
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=1470321125]
+z_index = 2
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Quit"
+
 [connection signal="pressed" from="VBoxContainer/Resume" to="." method="_on_resume_pressed"]
-[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="VBoxContainer/MainMenu" to="." method="_on_main_menu_pressed"]
+[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]

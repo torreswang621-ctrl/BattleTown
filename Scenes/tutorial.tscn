@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bh586eijv3puq"]
+
+[ext_resource type="Script" uid="uid://b1kps711vmkyk" path="res://Scripts/tutorial.gd" id="1_ka2pi"]
+
+[node name="Tutorial" type="Control" unique_id=568072477]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ka2pi")
+
+[node name="Return" type="Button" parent="." unique_id=1832398866]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -370.0
+offset_top = -109.0
+offset_right = -64.0
+offset_bottom = -56.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 32
+text = "Back to Main Menu"
+
+[connection signal="pressed" from="Return" to="." method="_on_return_pressed"]
