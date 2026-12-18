@@ -1,3 +1,8 @@
 [gd_scene format=3 uid="uid://155xx7s6y6ta"]
 
+[ext_resource type="PackedScene" uid="uid://1ovhl3hsdjdr" path="res://Scenes/PauseGame.tscn" id="1_jjgbg"]
+
 [node name="Main" type="Node2D" unique_id=706152051]
+
+[node name="PauseGame" parent="." unique_id=2097159333 instance=ExtResource("1_jjgbg")]
+visible = false

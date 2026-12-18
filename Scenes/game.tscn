@@ -1,5 +1,12 @@
 [gd_scene format=3 uid="uid://yicge48108e0"]
 
+[ext_resource type="Script" uid="uid://wp4bxhujcbjw" path="res://Scripts/game.gd" id="1_qxrlw"]
+[ext_resource type="PackedScene" uid="uid://1ovhl3hsdjdr" path="res://Scenes/PauseGame.tscn" id="2_wrm1d"]
+
 [node name="Node2D" type="Node2D" unique_id=603762007]
+script = ExtResource("1_qxrlw")
 
 [node name="S" type="Node2D" parent="." unique_id=59670572]
+
+[node name="PauseGame" parent="." unique_id=2097159333 instance=ExtResource("2_wrm1d")]
+visible = false
