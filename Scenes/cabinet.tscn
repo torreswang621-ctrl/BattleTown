@@ -1,14 +1,17 @@
 [gd_scene format=3 uid="uid://dttsbmkkopn0r"]
 
 [ext_resource type="Script" uid="uid://ibm2ceve1bhv" path="res://Scripts/cabinet.gd" id="1_7a4v6"]
+[ext_resource type="Texture2D" uid="uid://ve8sqj13212g" path="res://Assets/CabinetBack.png" id="2_imhc6"]
 
 [node name="Node2D" type="Node2D" unique_id=1904966592]
+scale = Vector2(4, 4)
 script = ExtResource("1_7a4v6")
 
 [node name="Door" type="Sprite2D" parent="." unique_id=2113978679]
 z_index = 2
 
 [node name="Back" type="Sprite2D" parent="." unique_id=1448638492]
+texture = ExtResource("2_imhc6")
 
 [node name="Item" type="Sprite2D" parent="." unique_id=875481701]
 z_index = 1

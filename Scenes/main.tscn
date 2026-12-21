@@ -1,8 +1,16 @@
 [gd_scene format=3 uid="uid://155xx7s6y6ta"]
 
+[ext_resource type="Script" uid="uid://cidkyo67efp8c" path="res://Scripts/main.gd" id="1_8gbba"]
 [ext_resource type="PackedScene" uid="uid://1ovhl3hsdjdr" path="res://Scenes/PauseGame.tscn" id="1_jjgbg"]
+[ext_resource type="PackedScene" uid="uid://dttsbmkkopn0r" path="res://Scenes/cabinet.tscn" id="2_bo1nx"]
 
 [node name="Main" type="Node2D" unique_id=706152051]
+script = ExtResource("1_8gbba")
 
 [node name="PauseGame" parent="." unique_id=2097159333 instance=ExtResource("1_jjgbg")]
 visible = false
+
+[node name="Wall1" type="Node2D" parent="." unique_id=1802958874]
+
+[node name="Key" parent="Wall1" unique_id=1904966592 instance=ExtResource("2_bo1nx")]
+position = Vector2(130, 953)
