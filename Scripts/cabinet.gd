@@ -4,14 +4,27 @@ extends Node2D
 var open = false
 var item = true
 var itemName:String
-func _ready() -> void:
-	if name == "Empty":
+func initialize(input:String) -> void:
+	if input == "Empty":
 		item = false
 	else:
-		itemName = name
-	pass
+		itemName = input
+	update_door()
 
-func _input(event: InputEvent) -> void:
+
+func update_door():
+	if open:
+		$Door.texture = load("res://Assets/CabinetOpen.png")
+	else:
+		$Door.texture = load("res://Assets/CabinetClosed.png")
+	if item:
+		$Item.visible = true
+		$Item.texture = load("res://Assets/Items/" + itemName + ".png")
+	else:
+		$Item.visible = false
+
+
+func _on_area_2d_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
 	if event.is_action_pressed("click"):
 		if open == false:
 			open = true
@@ -24,13 +37,3 @@ func _input(event: InputEvent) -> void:
 			else:
 				open = false
 	update_door()
-func update_door():
-	if open:
-		$Door.texture = load("res://Assets/CabinetOpen.png")
-	else:
-		$Door.texture = load("res://Assets/CabinetClosed.png")
-	if item:
-		$Item.visible = true
-		$Item.texture = load("res://Assets/Items/" + itemName + ".png")
-	else:
-		$Item.visible = false

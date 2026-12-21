@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bv3bt5444jwiy"]
+
+[ext_resource type="Texture2D" uid="uid://8e84debgko35" path="res://Assets/InvenSlot.png" id="1_1oq6g"]
+[ext_resource type="Script" uid="uid://el0kqfwvtrnb" path="res://Scenes/inven_slot.gd" id="1_ibuvi"]
+
+[node name="Node2D" type="Node2D" unique_id=1036977310]
+script = ExtResource("1_ibuvi")
+
+[node name="Slot" type="Sprite2D" parent="." unique_id=1953653465]
+texture = ExtResource("1_1oq6g")
+
+[node name="Item" type="Sprite2D" parent="." unique_id=1472516175]
+scale = Vector2(2, 2)
