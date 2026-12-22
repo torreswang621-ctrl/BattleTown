@@ -3,6 +3,9 @@
 [ext_resource type="Texture2D" uid="uid://8e84debgko35" path="res://Assets/InvenSlot.png" id="1_1oq6g"]
 [ext_resource type="Script" uid="uid://el0kqfwvtrnb" path="res://Scenes/inven_slot.gd" id="1_ibuvi"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1oq6g"]
+size = Vector2(151, 149)
+
 [node name="Node2D" type="Node2D" unique_id=1036977310]
 script = ExtResource("1_ibuvi")
 
@@ -11,3 +14,11 @@ texture = ExtResource("1_1oq6g")
 
 [node name="Item" type="Sprite2D" parent="." unique_id=1472516175]
 scale = Vector2(2, 2)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=420716466]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=911572013]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_1oq6g")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

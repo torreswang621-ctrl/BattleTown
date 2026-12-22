@@ -47,7 +47,7 @@ script = ExtResource("3_jjvhh")
 position = Vector2(0, 832)
 
 [node name="CabinetEmpty" parent="Wall1" unique_id=838484370 instance=ExtResource("2_bo1nx")]
-position = Vector2(0, 576)
+position = Vector2(0, 580)
 
 [node name="CabinetEmpty2" parent="Wall1" unique_id=1035139622 instance=ExtResource("2_bo1nx")]
 position = Vector2(256, 832)
