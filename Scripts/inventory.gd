@@ -17,8 +17,14 @@ func update_inventory():
 	$InvenSlot6.change(Global.Inventory[5], selected)
 
 
-func select(input:int):
+func clicked(input:int):
+	var old = selected
 	if input == selected:
+		selected = 0
+	elif old != 0 and Global.Inventory[old-1] != "" and Global.Inventory [input-1] == "":
+		var temp = Global.Inventory[old-1]
+		Global.Inventory[old-1] = Global.Inventory[input-1]
+		Global.Inventory[input-1] = temp
 		selected = 0
 	else:
 		selected = input

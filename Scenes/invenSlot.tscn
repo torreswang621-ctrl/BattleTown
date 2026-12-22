@@ -10,15 +10,16 @@ size = Vector2(151, 149)
 script = ExtResource("1_ibuvi")
 
 [node name="Slot" type="Sprite2D" parent="." unique_id=1953653465]
+z_index = -1
 texture = ExtResource("1_1oq6g")
 
 [node name="Item" type="Sprite2D" parent="." unique_id=1472516175]
+z_index = -1
 scale = Vector2(2, 2)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=420716466]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=911572013]
-position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_1oq6g")
 
 [connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

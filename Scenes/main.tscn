@@ -18,8 +18,10 @@ position = Vector2(1720, 0)
 script = ExtResource("3_21xkr")
 
 [node name="ColorRect" type="ColorRect" parent="Inventory" unique_id=1618253487]
+z_index = -1
 offset_right = 200.0
 offset_bottom = 1080.0
+mouse_filter = 2
 color = Color(0, 0, 0, 1)
 
 [node name="InvenSlot1" parent="Inventory" unique_id=1036977310 instance=ExtResource("3_kry3j")]
