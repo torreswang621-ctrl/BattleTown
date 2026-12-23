@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://b74fw1qtjektl"]
+
+[ext_resource type="Script" uid="uid://cdgdoms61xc5r" path="res://Scripts/combo_lock.gd" id="1_hy017"]
+
+[node name="ComboLock" type="Control" unique_id=1617133288]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_hy017")
+
+[node name="Background" type="TextureRect" parent="." unique_id=754320536]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 48.0
+anchor_bottom = 27.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Wheels" type="HBoxContainer" parent="." unique_id=151751217]
+layout_mode = 0
+offset_left = 287.00003
+offset_top = 424.0
+offset_right = 799.0
+offset_bottom = 518.25287
+scale = Vector2(2.61, 2.61)
+theme_override_constants/separation = 120

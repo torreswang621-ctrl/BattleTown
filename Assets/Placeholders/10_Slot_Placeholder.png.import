@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://0mc53g31qfsv"
-path="res://.godot/imported/10Slot_Placeholder.png-9c96076879427d77db2d6e9cfa3d9b0e.ctex"
+path="res://.godot/imported/10_Slot_Placeholder.png-ab6241aae629e201422f648626c18b0c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Placeholders/10Slot_Placeholder.png"
-dest_files=["res://.godot/imported/10Slot_Placeholder.png-9c96076879427d77db2d6e9cfa3d9b0e.ctex"]
+source_file="res://Assets/Placeholders/10_Slot_Placeholder.png"
+dest_files=["res://.godot/imported/10_Slot_Placeholder.png-ab6241aae629e201422f648626c18b0c.ctex"]
 
 [params]
 
