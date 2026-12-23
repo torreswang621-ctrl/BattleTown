@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bv3bt5444jwiy"]
 
 [ext_resource type="Texture2D" uid="uid://8e84debgko35" path="res://Assets/InvenSlot.png" id="1_1oq6g"]
-[ext_resource type="Script" uid="uid://el0kqfwvtrnb" path="res://Scenes/inven_slot.gd" id="1_ibuvi"]
+[ext_resource type="Script" uid="uid://el0kqfwvtrnb" path="res://Scripts/inven_slot.gd" id="1_ibuvi"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1oq6g"]
 size = Vector2(151, 149)

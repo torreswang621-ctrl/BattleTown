@@ -1,0 +1,274 @@
+[gd_scene format=3 uid="uid://yicge48108e0"]
+
+[ext_resource type="Script" uid="uid://wp4bxhujcbjw" path="res://Scripts/screenswitcher.gd" id="1_k6k0p"]
+[ext_resource type="Texture2D" uid="uid://dm3ljafcnj3sx" path="res://Assets/Placeholders/Screen_1_Placeholder.png" id="2_f3sqv"]
+[ext_resource type="Script" uid="uid://ppnej3pddrhu" path="res://Scripts/screenswitch_toggle.gd" id="2_y0f11"]
+[ext_resource type="Texture2D" uid="uid://bwcclp4to2uf7" path="res://Assets/Placeholders/Screen_2_Placeholder.png" id="3_y0f11"]
+[ext_resource type="Texture2D" uid="uid://c5clwsufc5b1x" path="res://Assets/Placeholders/Screen_3_Placeholder.png" id="4_8fsdk"]
+[ext_resource type="Texture2D" uid="uid://besnt2t6gd34k" path="res://Assets/Placeholders/Screen_4_Placeholder.png" id="5_rmn12"]
+[ext_resource type="Texture2D" uid="uid://hjaeg6uc33ps" path="res://Assets/Placeholders/Screen_5_Placeholder.png" id="6_m5ddy"]
+[ext_resource type="Texture2D" uid="uid://dshhvbvo51rrr" path="res://Assets/Placeholders/Side_Button_Placeholder_Normal.png" id="7_shudi"]
+[ext_resource type="Texture2D" uid="uid://unhwehq7pt6m" path="res://Assets/Placeholders/Side_Button_Placeholder_Clicked.png" id="8_1lxse"]
+[ext_resource type="Texture2D" uid="uid://imhmrpspk4uk" path="res://Assets/Placeholders/Side_Button_Placeholder_Hover.png" id="9_c144j"]
+
+[node name="ScreenSwitcher" type="Node2D" unique_id=603762007 node_paths=PackedStringArray("content_root", "routes")]
+script = ExtResource("1_k6k0p")
+content_root = NodePath("ContentRoot")
+routes = [NodePath("Route1"), NodePath("Route2"), NodePath("Route3"), NodePath("Route4"), NodePath("Route5")]
+
+[node name="ContentRoot" type="Node2D" parent="." unique_id=1880242292]
+
+[node name="Screen1" type="Node2D" parent="ContentRoot" unique_id=691281636]
+
+[node name="Screen1Placeholder" type="Sprite2D" parent="ContentRoot/Screen1" unique_id=148327111]
+position = Vector2(959.325, 540.25)
+scale = Vector2(2.1186273, 2.1186273)
+texture = ExtResource("2_f3sqv")
+
+[node name="Scene_1_Right" type="TextureButton" parent="ContentRoot/Screen1" unique_id=690367768]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1605.0
+offset_top = 533.0
+offset_right = 1652.0
+offset_bottom = 580.0
+grow_horizontal = 0
+grow_vertical = 2
+scale = Vector2(2, 2)
+texture_normal = ExtResource("7_shudi")
+texture_pressed = ExtResource("8_1lxse")
+texture_hover = ExtResource("9_c144j")
+texture_disabled = ExtResource("7_shudi")
+texture_focused = ExtResource("9_c144j")
+
+[node name="Scene_1_Up" type="TextureButton" parent="ContentRoot/Screen1" unique_id=785372923]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 911.0
+offset_top = 111.0
+offset_right = 958.0
+offset_bottom = 158.0
+grow_horizontal = 0
+grow_vertical = 2
+rotation = -1.5707964
+scale = Vector2(2, 2)
+texture_normal = ExtResource("7_shudi")
+texture_pressed = ExtResource("8_1lxse")
+texture_hover = ExtResource("9_c144j")
+texture_disabled = ExtResource("7_shudi")
+texture_focused = ExtResource("9_c144j")
+
+[node name="Scene_1_Down" type="TextureButton" parent="ContentRoot/Screen1" unique_id=652415755]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1008.0
+offset_top = 964.0
+offset_right = 1055.0
+offset_bottom = 1011.0
+grow_horizontal = 0
+grow_vertical = 2
+rotation = 1.5707964
+scale = Vector2(2, 2)
+texture_normal = ExtResource("7_shudi")
+texture_pressed = ExtResource("8_1lxse")
+texture_hover = ExtResource("9_c144j")
+texture_disabled = ExtResource("7_shudi")
+texture_focused = ExtResource("9_c144j")
+
+[node name="Scene_1_Left" type="TextureButton" parent="ContentRoot/Screen1" unique_id=633864936]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 120.0
+offset_top = 666.0
+offset_right = 167.0
+offset_bottom = 713.0
+grow_horizontal = 0
+grow_vertical = 2
+rotation = 3.1415927
+scale = Vector2(2, 2)
+texture_normal = ExtResource("7_shudi")
+texture_pressed = ExtResource("8_1lxse")
+texture_hover = ExtResource("9_c144j")
+texture_disabled = ExtResource("7_shudi")
+texture_focused = ExtResource("9_c144j")
+
+[node name="Screen2" type="Node2D" parent="ContentRoot" unique_id=1520191411]
+
+[node name="Screen2Placeholder" type="Sprite2D" parent="ContentRoot/Screen2" unique_id=180876936]
+position = Vector2(2881, 540)
+scale = Vector2(2.119, 2.119)
+texture = ExtResource("3_y0f11")
+
+[node name="Scene_2_Left" type="TextureButton" parent="ContentRoot/Screen2" unique_id=636222665]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 2062.0
+offset_top = 633.0
+offset_right = 2109.0
+offset_bottom = 680.0
+grow_horizontal = 0
+grow_vertical = 2
+rotation = 3.1415927
+scale = Vector2(2, 2)
+texture_normal = ExtResource("7_shudi")
+texture_pressed = ExtResource("8_1lxse")
+texture_hover = ExtResource("9_c144j")
+texture_disabled = ExtResource("7_shudi")
+texture_focused = ExtResource("9_c144j")
+
+[node name="Screen3" type="Node2D" parent="ContentRoot" unique_id=1585437955]
+
+[node name="Screen3Placeholder" type="Sprite2D" parent="ContentRoot/Screen3" unique_id=945986141]
+position = Vector2(-962, 541)
+scale = Vector2(2.119, 2.119)
+texture = ExtResource("4_8fsdk")
+
+[node name="Scene_3_Right" type="TextureButton" parent="ContentRoot/Screen3" unique_id=1769679385]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -301.0
+offset_top = 564.0
+offset_right = -254.0
+offset_bottom = 611.0
+grow_horizontal = 0
+grow_vertical = 2
+scale = Vector2(2, 2)
+texture_normal = ExtResource("7_shudi")
+texture_pressed = ExtResource("8_1lxse")
+texture_hover = ExtResource("9_c144j")
+texture_disabled = ExtResource("7_shudi")
+texture_focused = ExtResource("9_c144j")
+
+[node name="Screen4" type="Node2D" parent="ContentRoot" unique_id=2011284703]
+
+[node name="Screen4Placeholder" type="Sprite2D" parent="ContentRoot/Screen4" unique_id=267237932]
+position = Vector2(959, -541.00006)
+scale = Vector2(2.119, 2.119)
+texture = ExtResource("5_rmn12")
+
+[node name="Scene_4_Down" type="TextureButton" parent="ContentRoot/Screen4" unique_id=603490619]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1009.0
+offset_top = -134.0
+offset_right = 1056.0
+offset_bottom = -87.0
+grow_horizontal = 0
+grow_vertical = 2
+rotation = 1.5707964
+scale = Vector2(2, 2)
+texture_normal = ExtResource("7_shudi")
+texture_pressed = ExtResource("8_1lxse")
+texture_hover = ExtResource("9_c144j")
+texture_disabled = ExtResource("7_shudi")
+texture_focused = ExtResource("9_c144j")
+
+[node name="Screen5" type="Node2D" parent="ContentRoot" unique_id=1381156849]
+
+[node name="Screen5Placeholder" type="Sprite2D" parent="ContentRoot/Screen5" unique_id=1125669502]
+position = Vector2(959.00006, 1620)
+scale = Vector2(2.119, 2.119)
+texture = ExtResource("6_m5ddy")
+
+[node name="Scene_5_Up" type="TextureButton" parent="ContentRoot/Screen5" unique_id=1914102282]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 908.0
+offset_top = 1213.0
+offset_right = 955.0
+offset_bottom = 1260.0
+grow_horizontal = 0
+grow_vertical = 2
+rotation = -1.5707964
+scale = Vector2(2, 2)
+texture_normal = ExtResource("7_shudi")
+texture_pressed = ExtResource("8_1lxse")
+texture_hover = ExtResource("9_c144j")
+texture_disabled = ExtResource("7_shudi")
+texture_focused = ExtResource("9_c144j")
+
+[node name="Route1" type="Node" parent="." unique_id=251192961 node_paths=PackedStringArray("placeholder", "screen_anchor", "up_arrow", "down_arrow", "left_arrow", "right_arrow", "up_button", "down_button", "left_button", "right_button")]
+script = ExtResource("2_y0f11")
+placeholder = NodePath("../ContentRoot/Screen1/Screen1Placeholder")
+screen_anchor = NodePath("../ContentRoot/Screen1/Screen1Placeholder")
+up_level = 4
+down_level = 5
+left_level = 3
+right_level = 2
+up_arrow = NodePath("../ContentRoot/Screen1/Scene_1_Up")
+down_arrow = NodePath("../ContentRoot/Screen1/Scene_1_Down")
+left_arrow = NodePath("../ContentRoot/Screen1/Scene_1_Left")
+right_arrow = NodePath("../ContentRoot/Screen1/Scene_1_Right")
+up_button = NodePath("../ContentRoot/Screen1/Scene_1_Up")
+down_button = NodePath("../ContentRoot/Screen1/Scene_1_Down")
+left_button = NodePath("../ContentRoot/Screen1/Scene_1_Left")
+right_button = NodePath("../ContentRoot/Screen1/Scene_1_Right")
+
+[node name="Route2" type="Node" parent="." unique_id=160693077 node_paths=PackedStringArray("placeholder", "screen_anchor", "left_arrow", "left_button")]
+script = ExtResource("2_y0f11")
+level_number = 2
+placeholder = NodePath("../ContentRoot/Screen2/Screen2Placeholder")
+screen_anchor = NodePath("../ContentRoot/Screen2/Screen2Placeholder")
+left_level = 1
+left_arrow = NodePath("../ContentRoot/Screen2/Scene_2_Left")
+left_button = NodePath("../ContentRoot/Screen2/Scene_2_Left")
+
+[node name="Route3" type="Node" parent="." unique_id=199587774 node_paths=PackedStringArray("placeholder", "screen_anchor", "right_arrow", "right_button")]
+script = ExtResource("2_y0f11")
+level_number = 3
+placeholder = NodePath("../ContentRoot/Screen3/Screen3Placeholder")
+screen_anchor = NodePath("../ContentRoot/Screen3/Screen3Placeholder")
+right_level = 1
+right_arrow = NodePath("../ContentRoot/Screen3/Scene_3_Right")
+right_button = NodePath("../ContentRoot/Screen3/Scene_3_Right")
+
+[node name="Route4" type="Node" parent="." unique_id=294491195 node_paths=PackedStringArray("placeholder", "screen_anchor", "down_arrow", "down_button")]
+script = ExtResource("2_y0f11")
+level_number = 4
+placeholder = NodePath("../ContentRoot/Screen4/Screen4Placeholder")
+screen_anchor = NodePath("../ContentRoot/Screen4/Screen4Placeholder")
+down_level = 1
+down_arrow = NodePath("../ContentRoot/Screen4/Scene_4_Down")
+down_button = NodePath("../ContentRoot/Screen4/Scene_4_Down")
+
+[node name="Route5" type="Node" parent="." unique_id=833565110 node_paths=PackedStringArray("placeholder", "screen_anchor", "up_arrow", "up_button")]
+script = ExtResource("2_y0f11")
+level_number = 5
+placeholder = NodePath("../ContentRoot/Screen5/Screen5Placeholder")
+screen_anchor = NodePath("../ContentRoot/Screen5/Screen5Placeholder")
+up_level = 1
+up_arrow = NodePath("../ContentRoot/Screen5/Scene_5_Up")
+up_button = NodePath("../ContentRoot/Screen5/Scene_5_Up")
+
+[connection signal="pressed" from="ContentRoot/Screen1/Scene_1_Right" to="." method="_on_scene_1_right_pressed"]
+[connection signal="pressed" from="ContentRoot/Screen1/Scene_1_Up" to="." method="_on_scene_1_up_pressed"]
+[connection signal="pressed" from="ContentRoot/Screen1/Scene_1_Down" to="." method="_on_scene_1_down_pressed"]
+[connection signal="pressed" from="ContentRoot/Screen1/Scene_1_Left" to="." method="_on_scene_1_left_pressed"]
+[connection signal="pressed" from="ContentRoot/Screen2/Scene_2_Left" to="." method="_on_scene_2_left_pressed"]
+[connection signal="pressed" from="ContentRoot/Screen3/Scene_3_Right" to="." method="_on_scene_3_right_pressed"]
+[connection signal="pressed" from="ContentRoot/Screen4/Scene_4_Down" to="." method="_on_scene_4_down_pressed"]
+[connection signal="pressed" from="ContentRoot/Screen5/Scene_5_Up" to="." method="_on_scene_5_up_pressed"]

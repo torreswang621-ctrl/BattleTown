@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1drxp6fdvs3o"
-path="res://.godot/imported/pixil-frame-0 (2).png-a0bcb1ca828641da1f7167bb9fce2e45.ctex"
+uid="uid://dshhvbvo51rrr"
+path="res://.godot/imported/Side_Button_Placeholder_Normal.png-885cd179e5e9a67a35cf2750c18224bc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Scripts/pixil-frame-0 (2).png"
-dest_files=["res://.godot/imported/pixil-frame-0 (2).png-a0bcb1ca828641da1f7167bb9fce2e45.ctex"]
+source_file="res://Assets/Placeholders/Side_Button_Placeholder_Normal.png"
+dest_files=["res://.godot/imported/Side_Button_Placeholder_Normal.png-885cd179e5e9a67a35cf2750c18224bc.ctex"]
 
 [params]
 

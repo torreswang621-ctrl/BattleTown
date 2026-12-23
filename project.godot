@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="New Game Project"
+config/name="The Basement"
 run/main_scene="uid://bbvbfgsytow76"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
