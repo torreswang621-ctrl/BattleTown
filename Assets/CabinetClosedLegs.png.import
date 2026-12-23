@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b45g4xavxrcdo"
-path="res://.godot/imported/CabinetOpenLegs.png-28f740b347a0fc2b32cee4158699e00f.ctex"
+uid="uid://d3rkm68rop5hl"
+path="res://.godot/imported/CabinetClosedLegs.png-08a384a20abf5ce22b2e48e233bb5551.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Cabinet/CabinetOpenLegs.png"
-dest_files=["res://.godot/imported/CabinetOpenLegs.png-28f740b347a0fc2b32cee4158699e00f.ctex"]
+source_file="res://Assets/CabinetClosedLegs.png"
+dest_files=["res://.godot/imported/CabinetClosedLegs.png-08a384a20abf5ce22b2e48e233bb5551.ctex"]
 
 [params]
 

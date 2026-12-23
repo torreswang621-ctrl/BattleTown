@@ -3,8 +3,7 @@ class_name ScreenRoute
 
 #torres this is the level ID
 @export_range(1,999) var level_number: int = 1
-@export var placeholder: CanvasItem
-@export var placeholder_texture: Texture2D
+@export var wall: Node2D
 @export var screen_anchor: Node2D
 #set one of these to 0 to disable them
 @export_range(0,999) var up_level: int = 0

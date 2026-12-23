@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cdri0mq8u0o8n"]
+
+[ext_resource type="Script" uid="uid://n25sbsyculm8" path="res://Scripts/wall_1.gd" id="1_sdwtl"]
+[ext_resource type="PackedScene" uid="uid://dttsbmkkopn0r" path="res://Scenes/cabinet.tscn" id="2_kcp5g"]
+
+[node name="Wall1" type="Node2D" unique_id=1880937618]
+script = ExtResource("1_sdwtl")
+
+[node name="CabinetKey" parent="." unique_id=1904966592 instance=ExtResource("2_kcp5g")]
+position = Vector2(0, 832)
+
+[node name="CabinetEmpty" parent="." unique_id=366241965 instance=ExtResource("2_kcp5g")]
+position = Vector2(0, 580)
+
+[node name="CabinetEmpty2" parent="." unique_id=1904132738 instance=ExtResource("2_kcp5g")]
+position = Vector2(256, 832)

@@ -47,11 +47,8 @@ func _refresh_routes() -> void:
 	for route in routes:
 		if route == null:
 			continue
-		if route.placeholder != null:
-			if route.placeholder is Label:
-				(route.placeholder as Label).text = str(route.level_number)
-			elif route.placeholder is Sprite2D and route.placeholder_texture != null:
-				(route.placeholder as Sprite2D).texture = route.placeholder_texture
+		if route.wall != null:
+			route.wall.visible = true
 		_set_arrow(route.up_arrow, route.up_level > 0)
 		_set_arrow(route.down_arrow, route.down_level > 0)
 		_set_arrow(route.left_arrow, route.left_level > 0)

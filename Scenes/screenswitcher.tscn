@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://c5clwsufc5b1x" path="res://Assets/Placeholders/Screen_3_Placeholder.png" id="4_8fsdk"]
 [ext_resource type="Texture2D" uid="uid://besnt2t6gd34k" path="res://Assets/Placeholders/Screen_4_Placeholder.png" id="5_rmn12"]
 [ext_resource type="Texture2D" uid="uid://hjaeg6uc33ps" path="res://Assets/Placeholders/Screen_5_Placeholder.png" id="6_m5ddy"]
+[ext_resource type="PackedScene" uid="uid://cdri0mq8u0o8n" path="res://Scenes/wall1.tscn" id="6_y0f11"]
 [ext_resource type="Texture2D" uid="uid://dshhvbvo51rrr" path="res://Assets/Placeholders/Side_Button_Placeholder_Normal.png" id="7_shudi"]
 [ext_resource type="Texture2D" uid="uid://unhwehq7pt6m" path="res://Assets/Placeholders/Side_Button_Placeholder_Clicked.png" id="8_1lxse"]
 [ext_resource type="Texture2D" uid="uid://imhmrpspk4uk" path="res://Assets/Placeholders/Side_Button_Placeholder_Hover.png" id="9_c144j"]
@@ -103,6 +104,8 @@ texture_pressed = ExtResource("8_1lxse")
 texture_hover = ExtResource("9_c144j")
 texture_disabled = ExtResource("7_shudi")
 texture_focused = ExtResource("9_c144j")
+
+[node name="Wall1" parent="ContentRoot/Screen1" unique_id=1880937618 instance=ExtResource("6_y0f11")]
 
 [node name="Screen2" type="Node2D" parent="ContentRoot" unique_id=1520191411]
 
@@ -211,9 +214,8 @@ texture_hover = ExtResource("9_c144j")
 texture_disabled = ExtResource("7_shudi")
 texture_focused = ExtResource("9_c144j")
 
-[node name="Route1" type="Node" parent="." unique_id=251192961 node_paths=PackedStringArray("placeholder", "screen_anchor", "up_arrow", "down_arrow", "left_arrow", "right_arrow", "up_button", "down_button", "left_button", "right_button")]
+[node name="Route1" type="Node" parent="." unique_id=251192961 node_paths=PackedStringArray("screen_anchor", "up_arrow", "down_arrow", "left_arrow", "right_arrow", "up_button", "down_button", "left_button", "right_button")]
 script = ExtResource("2_y0f11")
-placeholder = NodePath("../ContentRoot/Screen1/Screen1Placeholder")
 screen_anchor = NodePath("../ContentRoot/Screen1/Screen1Placeholder")
 up_level = 4
 down_level = 5
@@ -228,37 +230,33 @@ down_button = NodePath("../ContentRoot/Screen1/Scene_1_Down")
 left_button = NodePath("../ContentRoot/Screen1/Scene_1_Left")
 right_button = NodePath("../ContentRoot/Screen1/Scene_1_Right")
 
-[node name="Route2" type="Node" parent="." unique_id=160693077 node_paths=PackedStringArray("placeholder", "screen_anchor", "left_arrow", "left_button")]
+[node name="Route2" type="Node" parent="." unique_id=160693077 node_paths=PackedStringArray("screen_anchor", "left_arrow", "left_button")]
 script = ExtResource("2_y0f11")
 level_number = 2
-placeholder = NodePath("../ContentRoot/Screen2/Screen2Placeholder")
 screen_anchor = NodePath("../ContentRoot/Screen2/Screen2Placeholder")
 left_level = 1
 left_arrow = NodePath("../ContentRoot/Screen2/Scene_2_Left")
 left_button = NodePath("../ContentRoot/Screen2/Scene_2_Left")
 
-[node name="Route3" type="Node" parent="." unique_id=199587774 node_paths=PackedStringArray("placeholder", "screen_anchor", "right_arrow", "right_button")]
+[node name="Route3" type="Node" parent="." unique_id=199587774 node_paths=PackedStringArray("screen_anchor", "right_arrow", "right_button")]
 script = ExtResource("2_y0f11")
 level_number = 3
-placeholder = NodePath("../ContentRoot/Screen3/Screen3Placeholder")
 screen_anchor = NodePath("../ContentRoot/Screen3/Screen3Placeholder")
 right_level = 1
 right_arrow = NodePath("../ContentRoot/Screen3/Scene_3_Right")
 right_button = NodePath("../ContentRoot/Screen3/Scene_3_Right")
 
-[node name="Route4" type="Node" parent="." unique_id=294491195 node_paths=PackedStringArray("placeholder", "screen_anchor", "down_arrow", "down_button")]
+[node name="Route4" type="Node" parent="." unique_id=294491195 node_paths=PackedStringArray("screen_anchor", "down_arrow", "down_button")]
 script = ExtResource("2_y0f11")
 level_number = 4
-placeholder = NodePath("../ContentRoot/Screen4/Screen4Placeholder")
 screen_anchor = NodePath("../ContentRoot/Screen4/Screen4Placeholder")
 down_level = 1
 down_arrow = NodePath("../ContentRoot/Screen4/Scene_4_Down")
 down_button = NodePath("../ContentRoot/Screen4/Scene_4_Down")
 
-[node name="Route5" type="Node" parent="." unique_id=833565110 node_paths=PackedStringArray("placeholder", "screen_anchor", "up_arrow", "up_button")]
+[node name="Route5" type="Node" parent="." unique_id=833565110 node_paths=PackedStringArray("screen_anchor", "up_arrow", "up_button")]
 script = ExtResource("2_y0f11")
 level_number = 5
-placeholder = NodePath("../ContentRoot/Screen5/Screen5Placeholder")
 screen_anchor = NodePath("../ContentRoot/Screen5/Screen5Placeholder")
 up_level = 1
 up_arrow = NodePath("../ContentRoot/Screen5/Scene_5_Up")

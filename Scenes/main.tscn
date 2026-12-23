@@ -3,10 +3,8 @@
 [ext_resource type="Script" uid="uid://cidkyo67efp8c" path="res://Scripts/main.gd" id="1_8gbba"]
 [ext_resource type="PackedScene" uid="uid://1ovhl3hsdjdr" path="res://Scenes/PauseGame.tscn" id="1_jjgbg"]
 [ext_resource type="PackedScene" uid="uid://yicge48108e0" path="res://Scenes/screenswitcher.tscn" id="2_6bp64"]
-[ext_resource type="PackedScene" uid="uid://dttsbmkkopn0r" path="res://Scenes/cabinet.tscn" id="2_bo1nx"]
 [ext_resource type="Script" uid="uid://cjeh6rk2uv7ci" path="res://Scripts/inventory.gd" id="3_21xkr"]
-[ext_resource type="Script" uid="uid://n25sbsyculm8" path="res://Scripts/wall_1.gd" id="3_jjvhh"]
-[ext_resource type="PackedScene" uid="uid://bv3bt5444jwiy" path="res://Scenes/invenSlot.tscn" id="3_kry3j"]
+[ext_resource type="PackedScene" uid="uid://bv3bt5444jwiy" path="res://Scenes/inven_slot.tscn" id="3_kry3j"]
 
 [node name="Level1" type="Node2D" unique_id=706152051]
 script = ExtResource("1_8gbba")
@@ -14,7 +12,6 @@ script = ExtResource("1_8gbba")
 [node name="ScreenSwitcher" parent="." unique_id=603762007 instance=ExtResource("2_6bp64")]
 
 [node name="PauseGame" parent="." unique_id=2097159333 instance=ExtResource("1_jjgbg")]
-visible = false
 
 [node name="Inventory" type="Node2D" parent="." unique_id=627145510]
 position = Vector2(1720, 0)
@@ -44,15 +41,3 @@ position = Vector2(100, 750)
 
 [node name="InvenSlot6" parent="Inventory" unique_id=809151994 instance=ExtResource("3_kry3j")]
 position = Vector2(100, 915)
-
-[node name="Wall1" type="Node2D" parent="." unique_id=1802958874]
-script = ExtResource("3_jjvhh")
-
-[node name="CabinetKey" parent="Wall1" unique_id=1904966592 instance=ExtResource("2_bo1nx")]
-position = Vector2(0, 832)
-
-[node name="CabinetEmpty" parent="Wall1" unique_id=838484370 instance=ExtResource("2_bo1nx")]
-position = Vector2(0, 580)
-
-[node name="CabinetEmpty2" parent="Wall1" unique_id=1035139622 instance=ExtResource("2_bo1nx")]
-position = Vector2(256, 832)
