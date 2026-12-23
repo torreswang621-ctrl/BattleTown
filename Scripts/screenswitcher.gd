@@ -80,7 +80,10 @@ func go_to_level(target_level: int, direction: StringName = &"custom") -> void:
 	var previous_level := current_level
 	current_level = target_level
 	_is_sliding = true
-	var destination := _position_to_center(target_route.screen_anchor)
+	var destination := _position_to_top_left(target_route.screen_anchor)
+	#print("CURRENT POSITION: ", content_root.position)
+	#print("TARGET POSITION: ", destination)
+	#print("ANCHOR POSITION: ", target_route.screen_anchor.position)
 	if _tween != null and _tween.is_running():
 		_tween.kill()
 	_tween = create_tween()
@@ -102,11 +105,12 @@ func _snap_to_current_screen() -> void:
 		push_warning("no route for starting level %d" % current_level)
 		return
 	if route.screen_anchor != null:
-		content_root.position = _position_to_center(route.screen_anchor)
+		content_root.position = _position_to_top_left(route.screen_anchor)
 
-func _position_to_center(anchor: Node2D) -> Vector2:
-	var viewport_center := get_viewport_rect().size * 0.5
-	return viewport_center - anchor.position
+func _position_to_top_left(anchor: Node2D) -> Vector2:
+	#var viewport_center := get_viewport_rect().size * 0.5
+	#return viewport_center - anchor.position
+	return -anchor.position
 	
 func _get_route(level_number: int) -> ScreenRoute:
 	for route in routes:

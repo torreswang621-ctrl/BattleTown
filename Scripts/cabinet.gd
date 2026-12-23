@@ -44,7 +44,7 @@ func _on_area_2d_input_event(_viewport: Node, event: InputEvent, _shape_idx: int
 			open = true
 		else:
 			if item == true:
-				if get_parent().get_parent().add_item(itemName):
+				if get_tree().root.get_node("Level1").add_item(itemName):
 					item = false #Inven full
 				else:
 					pass

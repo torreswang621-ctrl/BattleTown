@@ -7,10 +7,10 @@
 script = ExtResource("1_sdwtl")
 
 [node name="CabinetKey" parent="." unique_id=1904966592 instance=ExtResource("2_kcp5g")]
-position = Vector2(0, 832)
+position = Vector2(44, 832)
 
 [node name="CabinetEmpty" parent="." unique_id=366241965 instance=ExtResource("2_kcp5g")]
-position = Vector2(0, 580)
+position = Vector2(44, 580)
 
 [node name="CabinetEmpty2" parent="." unique_id=1904132738 instance=ExtResource("2_kcp5g")]
-position = Vector2(256, 832)
+position = Vector2(300, 832)
