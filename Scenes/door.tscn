@@ -1,3 +1,68 @@
 [gd_scene format=3 uid="uid://dwy7f7ij1ye76"]
 
-[node name="Node2D" type="Node2D" unique_id=997662235]
+[ext_resource type="Script" uid="uid://j6k8g1rwxet" path="res://Scripts/door.gd" id="1_a43ba"]
+[ext_resource type="Texture2D" uid="uid://da8p8stnx3x0a" path="res://Assets/Placeholders/Door_Background_Placeholder.png" id="2_burcv"]
+[ext_resource type="Texture2D" uid="uid://bbs3e0qjpmxde" path="res://Assets/Placeholders/DeleteLater.png" id="3_kj2pw"]
+[ext_resource type="Texture2D" uid="uid://buyygqqh041uk" path="res://Assets/Placeholders/Door_Unlocked_Placeholder.png" id="4_8c32u"]
+[ext_resource type="Texture2D" uid="uid://bbdj8g1na8l28" path="res://Assets/Placeholders/Door_Locked_Placeholder.png" id="5_ovubi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sl2j7"]
+size = Vector2(70, 118)
+
+[node name="Door" type="Node2D" unique_id=228165460]
+script = ExtResource("1_a43ba")
+
+[node name="DoorBackground" type="Sprite2D" parent="." unique_id=1060682642]
+z_index = 2
+texture = ExtResource("2_burcv")
+
+[node name="DeleteLater(testing object)" type="Sprite2D" parent="." unique_id=914920032]
+z_index = 3
+position = Vector2(14.945874, -5.9604645e-07)
+scale = Vector2(0.19587626, 0.19587629)
+texture = ExtResource("3_kj2pw")
+
+[node name="OpenDoor" type="Sprite2D" parent="." unique_id=695251766]
+z_index = 4
+position = Vector2(30, 0)
+texture = ExtResource("4_8c32u")
+
+[node name="ClosedDoor" type="Sprite2D" parent="." unique_id=1574833528]
+z_index = 4
+texture = ExtResource("5_ovubi")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1441646898]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1809085636]
+shape = SubResource("RectangleShape2D_sl2j7")
+
+[node name="LockedLayer" type="CanvasLayer" parent="." unique_id=1961572707]
+
+[node name="LockedPanel" type="Control" parent="LockedLayer" unique_id=1146781669]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -229.0
+offset_top = -37.0
+offset_right = 229.0
+offset_bottom = 37.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LockedTexture" type="TextureRect" parent="LockedLayer/LockedPanel" unique_id=1039901772]
+modulate = Color(1, 1, 1, 0.58431375)
+layout_mode = 0
+offset_right = 457.0
+offset_bottom = 72.0
+texture = ExtResource("2_burcv")
+expand_mode = 1
+
+[node name="LockedLabel" type="Label" parent="LockedLayer/LockedPanel" unique_id=1096843666]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 50
+text = "The door is locked."

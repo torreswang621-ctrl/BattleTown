@@ -1,6 +1,7 @@
 extends Node2D
 class_name ScreenSwitcher
 
+@export var inventory: Node2D
 signal screen_changed(previous_level: int, new_level: int, direction: StringName, duration: float)
 @export_group("Layout")
 @export var content_root: Node2D
@@ -17,13 +18,16 @@ var current_level: int
 var _is_sliding := false
 var _tween: Tween
 
+func _enter_tree() -> void:
+	$ContentRoot/Screen1/Wall1.inventory = inventory
+	
 func _ready() -> void:
 	z_index = background_z_level
 	current_level = starting_level
 	_connect_buttons()
 	_refresh_routes()
 	_snap_to_current_screen()
-	
+
 func _connect_buttons() -> void:
 	for route in routes:
 		if route == null:

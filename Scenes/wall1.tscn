@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://n25sbsyculm8" path="res://Scripts/wall_1.gd" id="1_sdwtl"]
 [ext_resource type="PackedScene" uid="uid://dttsbmkkopn0r" path="res://Scenes/cabinet.tscn" id="2_kcp5g"]
+[ext_resource type="PackedScene" uid="uid://dwy7f7ij1ye76" path="res://Scenes/door.tscn" id="3_kcp5g"]
 
 [node name="Wall1" type="Node2D" unique_id=1880937618]
 script = ExtResource("1_sdwtl")
@@ -14,3 +15,8 @@ position = Vector2(44, 580)
 
 [node name="CabinetEmpty2" parent="." unique_id=1904132738 instance=ExtResource("2_kcp5g")]
 position = Vector2(300, 832)
+
+[node name="Door" parent="." unique_id=228165460 instance=ExtResource("3_kcp5g")]
+position = Vector2(2422, 902)
+scale = Vector2(3, 3)
+weneedkeys = "Key"

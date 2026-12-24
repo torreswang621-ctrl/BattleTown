@@ -10,7 +10,8 @@
 [node name="Level1" type="Node2D" unique_id=706152051]
 script = ExtResource("1_8gbba")
 
-[node name="ScreenSwitcher" parent="." unique_id=603762007 instance=ExtResource("2_6bp64")]
+[node name="ScreenSwitcher" parent="." unique_id=603762007 node_paths=PackedStringArray("inventory") instance=ExtResource("2_6bp64")]
+inventory = NodePath("../Inventory")
 
 [node name="PauseGame" parent="." unique_id=2097159333 instance=ExtResource("1_jjgbg")]
 
@@ -44,5 +45,6 @@ position = Vector2(100, 750)
 position = Vector2(100, 915)
 
 [node name="ComboLock" parent="." unique_id=1617133288 instance=ExtResource("6_21xkr")]
+visible = false
 
 [connection signal="unlocked" from="ComboLock" to="." method="_on_combo_lock_unlocked"]

@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://155xx7s6y6ta"]
+
+[ext_resource type="Script" uid="uid://cidkyo67efp8c" path="res://Scripts/main.gd" id="1_8gbba"]
+[ext_resource type="PackedScene" uid="uid://1ovhl3hsdjdr" path="res://Scenes/PauseGame.tscn" id="1_jjgbg"]
+[ext_resource type="PackedScene" uid="uid://yicge48108e0" path="res://Scenes/screenswitcher.tscn" id="2_6bp64"]
+[ext_resource type="Script" uid="uid://cjeh6rk2uv7ci" path="res://Scripts/inventory.gd" id="3_21xkr"]
+[ext_resource type="PackedScene" uid="uid://bv3bt5444jwiy" path="res://Scenes/inven_slot.tscn" id="3_kry3j"]
+[ext_resource type="PackedScene" uid="uid://b74fw1qtjektl" path="res://Scenes/combo_lock.tscn" id="6_21xkr"]
+
+[node name="Level1" type="Node2D" unique_id=706152051]
+script = ExtResource("1_8gbba")
+
+[node name="ScreenSwitcher" parent="." unique_id=603762007 instance=ExtResource("2_6bp64")]
+
+[node name="PauseGame" parent="." unique_id=2097159333 instance=ExtResource("1_jjgbg")]
+
+[node name="Inventory" type="Node2D" parent="." unique_id=627145510]
+position = Vector2(1720, 0)
+script = ExtResource("3_21xkr")
+
+[node name="ColorRect" type="ColorRect" parent="Inventory" unique_id=1618253487]
+z_index = -1
+offset_right = 200.0
+offset_bottom = 1080.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="InvenSlot1" parent="Inventory" unique_id=1036977310 instance=ExtResource("3_kry3j")]
+position = Vector2(100, 90)
+
+[node name="InvenSlot2" parent="Inventory" unique_id=1184508337 instance=ExtResource("3_kry3j")]
+position = Vector2(100, 255)
+
+[node name="InvenSlot3" parent="Inventory" unique_id=1685559629 instance=ExtResource("3_kry3j")]
+position = Vector2(100, 420)
+
+[node name="InvenSlot4" parent="Inventory" unique_id=1632982699 instance=ExtResource("3_kry3j")]
+position = Vector2(100, 585)
+
+[node name="InvenSlot5" parent="Inventory" unique_id=1340136818 instance=ExtResource("3_kry3j")]
+position = Vector2(100, 750)
+
+[node name="InvenSlot6" parent="Inventory" unique_id=809151994 instance=ExtResource("3_kry3j")]
+position = Vector2(100, 915)
+
+[node name="ComboLock" parent="." unique_id=1617133288 instance=ExtResource("6_21xkr")]
+visible = false
+
+[connection signal="unlocked" from="ComboLock" to="." method="_on_combo_lock_unlocked"]

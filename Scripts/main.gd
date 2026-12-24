@@ -2,6 +2,9 @@ extends Node2D
 
 @onready var combo_lock: Control = $ComboLock
 
+func _enter_tree() -> void:
+	$ScreenSwitcher.inventory = $Inventory
+
 func _ready() -> void:
 	$Inventory.update_inventory()
 	var code: Array[int] = [2, 3, 4]
@@ -9,7 +12,7 @@ func _ready() -> void:
 
 func add_item(input:String) -> bool:
 	var index = 0
-	while index < Global.Inventory.size()-1:
+	while index < Global.Inventory.size():
 		if Global.Inventory[index] == "":
 			Global.Inventory[index] = input
 			$Inventory.update_inventory()
